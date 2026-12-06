@@ -25,7 +25,7 @@ temaDugme.addEventListener('click', () => {
 const vestine = [
   { naziv: 'HTML', procenat: 70 },
   { naziv: 'CSS', procenat: 55 },
-  { naziv: 'JavaScript', procenat: 30 },
+  { naziv: 'JavaScript', procenat: 35 },
 ];
 
 const trake = document.querySelectorAll('.napredak');
