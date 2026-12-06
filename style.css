@@ -1,0 +1,206 @@
+h1 {
+    color: #ffc0e0;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e4ec;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #555555;
+    padding: 20px;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #555555;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+img {
+    border-radius: 12px;
+}
+
+a {
+    color: #c2185b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #c2185b;
+}
+
+h2 {
+    color: #555555;
+    border-bottom: 2px solid #ffc0e0;
+    padding-bottom: 5px;
+}
+
+.kolone {
+    display: flex;
+    gap: 30px;
+}
+
+.kolone section {
+    flex: 1;
+}
+
+.kolone .siroka {
+    flex: 2;
+}
+
+.slika-tekst {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.vestine {
+    display: flex;
+    gap: 20px;
+}
+
+.vestina {
+    flex: 1;
+    background-color: #f5f0fa;
+    padding: 15px;
+    border-radius: 12px;
+    border-top: 4px solid #c2185b;
+}
+
+.vestina:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.vestina {
+    transition: 0.3s;
+}
+
+.ikonica {
+    font-size: 32px;
+}
+
+.traka {
+    background-color: #e0d8e8;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+
+#pozdrav {
+    color: white;
+    max-width: 800px;
+    margin: 5px auto 0;
+    padding: 0 20px;
+     font-size: 18px;
+
+}
+.napredak {
+    background-color: #c2185b;
+    height: 100%;
+    border-radius: 4px;
+    width: 0;
+    transition: width 1.5s ease;
+}
+
+.dugme-mesto {
+    max-width: 800px;
+    margin: 10px auto 0;
+    padding: 0 20px;
+}
+
+#temaDugme {
+    background-color: #ffc0e0;
+    color: #555555;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#temaDugme:hover {
+    background-color: #c2185b;
+    color: white;
+}
+
+/* Tamna tema */
+body.tamna {
+    background-color: #1e1a24;
+}
+
+body.tamna main {
+    background-color: #2b2533;
+    color: #eeeeee;
+}
+
+body.tamna h2 {
+    color: #ffc0e0;
+}
+
+body.tamna .vestina {
+    background-color: #3a3244;
+}
+
+body.tamna .traka {
+    background-color: #555555;
+}
+
+
+/* Klikabilne kartice */
+.vestina {
+    cursor: pointer;
+}
+
+.vestina.izabrana {
+    background-color: #ffc0e0;
+    transform: scale(1.03);
+}
+
+body.tamna .vestina.izabrana {
+    background-color: #8e4585;
+}
+
+/* Telefon – ekrani uži od 600px */
+@media (max-width: 600px) {
+    .kolone,
+    .slika-tekst,
+    .vestine {
+        flex-direction: column;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
