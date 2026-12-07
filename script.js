@@ -23,11 +23,11 @@ temaDugme.addEventListener('click', () => {
 
 // 3. Trake veština koje se pune
 const vestine = [
-  { naziv: 'HTML', procenat: 70 },
-  { naziv: 'CSS', procenat: 55 },
-  { naziv: 'JavaScript', procenat: 35 },
-  { naziv: 'Git', procenat: 25 },
-  { naziv: 'GitHub', procenat: 20 },
+  { naziv: 'HTML', procenat: 80 },
+  { naziv: 'CSS', procenat: 65 },
+  { naziv: 'JavaScript', procenat: 45 },
+  { naziv: 'Git', procenat: 50 },
+  { naziv: 'GitHub', procenat: 45 },
 ];
 
 const trake = document.querySelectorAll('.napredak');
