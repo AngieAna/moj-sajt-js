@@ -204,3 +204,18 @@ body.tamna .vestina.izabrana {
         height: auto;
     }
 }
+
+/* 5 kartica – lepši raspored */
+.vestine {
+    flex-wrap: wrap;
+}
+
+.vestina {
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.traka {
+    margin-top: auto;
+}

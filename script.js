@@ -26,6 +26,8 @@ const vestine = [
   { naziv: 'HTML', procenat: 70 },
   { naziv: 'CSS', procenat: 55 },
   { naziv: 'JavaScript', procenat: 35 },
+  { naziv: 'Git', procenat: 25 },
+  { naziv: 'GitHub', procenat: 20 },
 ];
 
 const trake = document.querySelectorAll('.napredak');
